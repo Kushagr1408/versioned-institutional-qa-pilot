@@ -1,0 +1,79 @@
+{
+  "263d94e6a48e39ae47c9b35dabf89c33cb664a860bb4c75ef0fcbccdce11b27b": {
+    "meta": {
+      "query_text": "What minimum marks in MTE and internal assessment are needed so that a student is not denied a second chance for that component?",
+      "n_passages": 3
+    },
+    "samples": [
+      "A student must secure at least 25% marks in the MTE and 25% marks in the internal assessment to avoid losing the second‑chance option.",
+      "A student must secure at least 25% marks in the MTE and 25% marks in the internal assessment to avoid losing the second‑chance opportunity.",
+      "A student must secure at least 25% marks in the MTE and 25% marks in the internal assessment to avoid losing the second‑chance opportunity."
+    ]
+  },
+  "969d627fab9ae231541c835ab718fe0729a8a74ab20f3288dda956de76872839": {
+    "meta": {
+      "query_text": "How many working days are there in an academic year?",
+      "n_passages": 3
+    },
+    "samples": [
+      "Not found",
+      "Not found",
+      "Not found"
+    ]
+  },
+  "7ec90f72efec03b83a98a3e6d103724e00dd8b9aae78e622b9222aaba4d09d3b": {
+    "meta": {
+      "query_text": "What weightage does the mid term examination (MTE) carry for lecture and tutorial courses?",
+      "n_passages": 3
+    },
+    "samples": [
+      "The mid term examination (MTE) carries a weightage of 50.",
+      "The mid term examination (MTE) carries a weightage of 50.",
+      "The mid term examination (MTE) carries a weightage of 50."
+    ]
+  },
+  "61e4d704ee7a0307fbb344341dd51df23cea3e0aa212a7defdb65aa1b0caf097": {
+    "meta": {
+      "query_text": "What is the minimum requirement for progressing from the first year to the second year?",
+      "n_passages": 3
+    },
+    "samples": [
+      "60% of total credits from (Semester I and Semester II).",
+      "60% of total credits from (Semester I and Semester II).",
+      "60% of total credits from (Semester I and Semester II)."
+    ]
+  },
+  "bcda307793516bb0b18bfa93ea4c1b36e90e921420bea49d626e8d87c437ab08": {
+    "meta": {
+      "query_text": "Under what condition is the CGPA calculated?",
+      "n_passages": 3
+    },
+    "samples": [
+      "The CGPA is calculated only when the grade points (minimum up to pass marks) for all semester examinations are available【1†L3-L5】【2†L1-L3】.",
+      "The CGPA is calculated only when the grade points (minimum up to pass marks) for all semester examinations are available【1】.",
+      "The CGPA is calculated only when the grade points (minimum up to pass marks) for all semester examinations are available【1】."
+    ]
+  },
+  "bf9646df0cd77b423190f3720e0c7e249e79cf332a1c66d9a173ae6825e5c51d": {
+    "meta": {
+      "query_text": "What minimum marks in MTE and internal assessment are needed so that a student is not denied a second chance for that component?",
+      "n_passages": 3
+    },
+    "samples": [
+      "Not found",
+      "Not found",
+      "Not found"
+    ]
+  },
+  "10b4acc5d1f1afc52891bdef54f00f58f62bbe8ee70012ff0f59b3526967c5e2": {
+    "meta": {
+      "query_text": "How many working days are there in an academic year?",
+      "n_passages": 3
+    },
+    "samples": [
+      "Not found",
+      "Not found",
+      "Not found"
+    ]
+  }
+}

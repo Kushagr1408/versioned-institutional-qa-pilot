@@ -1,0 +1,29 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "base_url": "https://api.groq.com/openai/v1",
+  "top_k": 3,
+  "repeats": 3,
+  "temperature": 0.0,
+  "sha256": {
+    "pilot_handbook_dataset.json": "722e92486e7f5746dc174e1f0c7356a4006914a4b8ddf81d0d6cfe708dc3eaed",
+    "diff_log.json": "69ea55c1074272e6f1bbb51f4497f8f425279386688198212f48bfe07b2b43a6",
+    "evaluate_baselines.py": "f256136142185f2d1935f558e8f76f0a4eaf099a02e63c7e8c69676518057c39"
+  },
+  "selected_tau": [
+    {
+      "repeat": 0,
+      "old": 0.0,
+      "corrected": 0.0
+    },
+    {
+      "repeat": 1,
+      "old": 0.0,
+      "corrected": 0.0
+    },
+    {
+      "repeat": 2,
+      "old": 0.0,
+      "corrected": 0.0
+    }
+  ]
+}

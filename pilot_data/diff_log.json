@@ -1,0 +1,72 @@
+{
+  "GU_LOAD_01": {
+    "is_modified": true,
+    "change_magnitude": 0.1795,
+    "change_type": "modified"
+  },
+  "GU_PASS_CRIT_01": {
+    "is_modified": true,
+    "change_magnitude": 1.0,
+    "change_type": "new_in_v1"
+  },
+  "GU_WORK_DAYS_01": {
+    "is_modified": true,
+    "change_magnitude": 1.0,
+    "change_type": "new_in_v1"
+  },
+  "GU_MTE_WEIGHT_01": {
+    "is_modified": false,
+    "change_magnitude": 0.0,
+    "change_type": "unchanged"
+  },
+  "GU_PROMO_01": {
+    "is_modified": false,
+    "change_magnitude": 0.0,
+    "change_type": "unchanged"
+  },
+  "GU_CGPA_01": {
+    "is_modified": false,
+    "change_magnitude": 0.0,
+    "change_type": "unchanged"
+  },
+  "GU_PERIOD_DUR_01": {
+    "is_modified": true,
+    "change_magnitude": 0.1333,
+    "change_type": "modified"
+  },
+  "GU_CAL_DUR_01": {
+    "is_modified": true,
+    "change_magnitude": 1.0,
+    "change_type": "new_in_v1"
+  },
+  "GU_CAT_TIME_01": {
+    "is_modified": true,
+    "change_magnitude": 1.0,
+    "change_type": "new_in_v1"
+  },
+  "GU_FEEDBACK_01": {
+    "is_modified": true,
+    "change_magnitude": 1.0,
+    "change_type": "removed_in_v1"
+  },
+  "GU_ETE_WEIGHT_01": {
+    "is_modified": false,
+    "change_magnitude": 0.0,
+    "change_type": "unchanged"
+  },
+  "GU_CIE_40_01": {
+    "is_modified": false,
+    "change_magnitude": 0.0,
+    "change_type": "unchanged"
+  },
+  "GU_MAND_01": {
+    "is_modified": false,
+    "change_magnitude": 0.0,
+    "change_type": "unchanged"
+  },
+  "GU_ATT_01": {
+    "is_modified": false,
+    "change_magnitude": 0.0,
+    "change_type": "unchanged"
+  }
+}

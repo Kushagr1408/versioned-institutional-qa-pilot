@@ -1,0 +1,6 @@
+# Keep every byte exactly as committed: NO CRLF/LF conversion.
+# MANIFEST.txt stores SHA-256 hashes, and Git for Windows would otherwise rewrite line endings
+# and silently change those hashes.
+* -text
+*.png binary
+*.pdf binary

@@ -1,0 +1,45 @@
+# ---- Secrets: never commit ----
+.env
+*.env
+RUN_LLM_FINAL.ps1
+*apikey*
+*api_key*
+
+# ---- Copyrighted handbook material: never commit ----
+corpus/*.jsonl
+corpus/*.txt
+*_text.txt
+corpus_extracted.json
+*Hand*Book*.pdf
+*Hand_book*.pdf
+raw_pdfs/
+
+# ---- Python / environment junk ----
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+site-packages/
+pyvenv.cfg
+
+# ---- Local working files ----
+*.bak
+*.backup*
+*.log
+*.zip
+*.rar
+.py/
+project/
+check_*/
+normalizer_audit_check/
+Thumbs.db
+.DS_Store
+*.docx
+Screenshot*.png
+
+# ---- PDFs: ignore all except the released figures ----
+*.pdf
+!fig1_all_metrics.pdf
+!fig2_validation_tau_sweep.pdf
+!fig3_test_f1_ci.pdf

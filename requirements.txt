@@ -1,0 +1,14 @@
+# Core: needed for everything in this repository
+numpy>=2.0,<3
+pypdf>=5.9,<7
+openai>=1.100,<3
+matplotlib>=3.8,<4          # generate_graphs.py only
+
+# Optional: only for the dense retriever (not used in the reported runs)
+# sentence-transformers>=3,<6
+# Optional: only as a PyMuPDF fallback when rebuilding the corpus from PDFs
+# pymupdf>=1.24,<2
+
+# Versions installed when this release was packaged (Dec 2026):
+#   Python 3.13.9, numpy 2.3.5, openai 2.54.0, pypdf 6.21.1, pymupdf 1.28.2, matplotlib 3.10.6
+# These are NOT a record of the environment used for the original runs (that record is incomplete).

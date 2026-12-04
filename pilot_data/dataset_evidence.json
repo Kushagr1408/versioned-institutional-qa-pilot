@@ -1,0 +1,194 @@
+[
+  {
+    "clause_id": "GU_LOAD_01",
+    "change_type": "modified",
+    "split": "val",
+    "v0_clause_text": "From 3rd semester onwards, the course load can range from the credits specified by the program. To register beyond 26 credits, provided: i) students have a CGPA of 7.5, ii) no backlogs, and iii) no involvement in disciplinary cases.",
+    "v1_clause_text": "From 3rd semester onwards, the course load can range from a minimum of 20 credits to a maximum of 26 credits, provided: i) students have a CGPA of 7.5, ii) no backlogs, and iii) no involvement in disciplinary cases.",
+    "v0_gold": [
+      33,
+      "the course load can range from the credits specified by the program"
+    ],
+    "v1_gold": [
+      33,
+      "the course load can range from a minimum of 20 credits to a maximum of 26 credits"
+    ]
+  },
+  {
+    "clause_id": "GU_PASS_CRIT_01",
+    "change_type": "new_in_v1",
+    "split": "val",
+    "v0_clause_text": null,
+    "v1_clause_text": "If a student fails to secure 25% marks in MTE, 25% in internal assessment (Quiz/Seminars/Workshops/Self-Learning/ Assignments, etc.), and 35% marks in (MTE + Internal Assessment), no second chance will be given for that component.",
+    "v0_gold": null,
+    "v1_gold": [
+      37,
+      "If a student fails to secure 25% marks in MTE, 25% in internal assessment (Quiz/Seminars/Workshops/Self-Learning/ Assignments, etc.), and 35% marks in (MTE + Internal Assessment), no second chance will be given for that component."
+    ]
+  },
+  {
+    "clause_id": "GU_WORK_DAYS_01",
+    "change_type": "new_in_v1",
+    "split": "val",
+    "v0_clause_text": null,
+    "v1_clause_text": "The total number of working days in an academic year are 180.",
+    "v0_gold": null,
+    "v1_gold": [
+      29,
+      "The total number of working days in an academic year are 180."
+    ]
+  },
+  {
+    "clause_id": "GU_MTE_WEIGHT_01",
+    "change_type": "unchanged",
+    "split": "val",
+    "v0_clause_text": "mid term examinations (MTE) ____ 30%",
+    "v1_clause_text": "mid term examinations (MTE) ____ 30%",
+    "v0_gold": [
+      38,
+      "mid term examinations (MTE) ____ 30%"
+    ],
+    "v1_gold": [
+      38,
+      "mid term examinations (MTE) ____ 30%"
+    ]
+  },
+  {
+    "clause_id": "GU_PROMO_01",
+    "change_type": "unchanged",
+    "split": "val",
+    "v0_clause_text": "I to II Year 60% of total credits from (Semester I and Semester II)",
+    "v1_clause_text": "I to II Year 60% of total credits from (Semester I and Semester II)",
+    "v0_gold": [
+      40,
+      "I to II Year 60% of total credits from (Semester I and Semester II)"
+    ],
+    "v1_gold": [
+      40,
+      "I to II Year 60% of total credits from (Semester I and Semester II)"
+    ]
+  },
+  {
+    "clause_id": "GU_CGPA_01",
+    "change_type": "unchanged",
+    "split": "val",
+    "v0_clause_text": "The CGPA is calculated only when the grade points (minimum up to pass marks) for all semester examinations are available.",
+    "v1_clause_text": "The CGPA is calculated only when the grade points (minimum up to pass marks) for all semester examinations are available.",
+    "v0_gold": [
+      40,
+      "The CGPA is calculated only when the grade points (minimum up to pass marks) for all semester examinations are available."
+    ],
+    "v1_gold": [
+      40,
+      "The CGPA is calculated only when the grade points (minimum up to pass marks) for all semester examinations are available."
+    ]
+  },
+  {
+    "clause_id": "GU_PERIOD_DUR_01",
+    "change_type": "modified",
+    "split": "test",
+    "v0_clause_text": "On every working day, there are ten periods, each called an instructional hour.",
+    "v1_clause_text": "On every working day, there are ten periods each of 50 minutes duration called an instructional hour.",
+    "v0_gold": null,
+    "v1_gold": [
+      29,
+      "ten periods each of 50 minutes duration called an instructional hour"
+    ]
+  },
+  {
+    "clause_id": "GU_CAL_DUR_01",
+    "change_type": "new_in_v1",
+    "split": "test",
+    "v0_clause_text": null,
+    "v1_clause_text": "Duration of Regular Semester 19 weeks Duration of Summer Semester 08 weeks",
+    "v0_gold": null,
+    "v1_gold": [
+      29,
+      "Duration of Summer Semester 08 weeks"
+    ]
+  },
+  {
+    "clause_id": "GU_CAT_TIME_01",
+    "change_type": "new_in_v1",
+    "split": "test",
+    "v0_clause_text": null,
+    "v1_clause_text": "CAT 1 Continuous Assessment Test 1; held approximately 6-7 weeks after the start of the semester",
+    "v0_gold": null,
+    "v1_gold": [
+      17,
+      "held approximately 6-7 weeks after the start of the semester"
+    ]
+  },
+  {
+    "clause_id": "GU_FEEDBACK_01",
+    "change_type": "removed_in_v1",
+    "split": "test",
+    "v0_clause_text": "Within each semester, three online feedback sessions are conducted, focusing specifically on the teaching and learning environment.",
+    "v1_clause_text": null,
+    "v0_gold": [
+      61,
+      "Within each semester, three online feedback sessions are conducted"
+    ],
+    "v1_gold": null
+  },
+  {
+    "clause_id": "GU_ETE_WEIGHT_01",
+    "change_type": "unchanged",
+    "split": "test",
+    "v0_clause_text": "SEE / ETE 50%",
+    "v1_clause_text": "SEE / ETE 50%",
+    "v0_gold": [
+      38,
+      "SEE / ETE 50%"
+    ],
+    "v1_gold": [
+      38,
+      "SEE / ETE 50%"
+    ]
+  },
+  {
+    "clause_id": "GU_CIE_40_01",
+    "change_type": "unchanged",
+    "split": "test",
+    "v0_clause_text": "A student is required to obtain the prescribed marks in CIE (overall 40% marks in the internal component to qualify for the award of a degree.",
+    "v1_clause_text": "A student is required to obtain the prescribed marks in CIE (overall 40% marks in the internal component to qualify for the award of a degree.",
+    "v0_gold": [
+      28,
+      "A student is required to obtain the prescribed marks in CIE (overall 40% marks in the internal component to qualify for the award of a degree."
+    ],
+    "v1_gold": [
+      27,
+      "A student is required to obtain the prescribed marks in CIE (overall 40% marks in the internal component to qualify for the award of a degree."
+    ]
+  },
+  {
+    "clause_id": "GU_MAND_01",
+    "change_type": "unchanged",
+    "split": "test",
+    "v0_clause_text": "Mandatory courses will not carry any credits.",
+    "v1_clause_text": "Mandatory courses will not carry any credits.",
+    "v0_gold": [
+      28,
+      "Mandatory courses will not carry any credits."
+    ],
+    "v1_gold": [
+      27,
+      "Mandatory courses will not carry any credits."
+    ]
+  },
+  {
+    "clause_id": "GU_ATT_01",
+    "change_type": "unchanged",
+    "split": "test",
+    "v0_clause_text": "In-case of unavoidable circumstances, if students’ attendance drops below 50%, the student is will not be eligible to appear in the mid-term examination (MTE) and if it drops, below 75% the students are not will not be eligible to appear in the end term examination (ETE) and Practical examinations.",
+    "v1_clause_text": "In-case of unavoidable circumstances, if students’ attendance drops below 50%, the student is will not be eligible to appear in the mid-term examination (MTE) and if it drops, below 75% the students are not will not be eligible to appear in the end term examination (ETE) and Practical examinations.",
+    "v0_gold": [
+      31,
+      "below 75% the students are not will not be eligible to appear in the end term examination (ETE)"
+    ],
+    "v1_gold": [
+      32,
+      "below 75% the students are not will not be eligible to appear in the end term examination (ETE)"
+    ]
+  }
+]

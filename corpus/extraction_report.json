@@ -1,0 +1,18 @@
+{
+  "v0": {
+    "pdf": "/root/.claude/uploads/bec26a70-0f55-5959-8160-62e58d70959f/cfd1a6ca-Hand-Book-2024-2513th-September-2024Updated.pdf",
+    "pages_ok": 89,
+    "pages_skipped": [],
+    "pages_pymupdf_fallback": [],
+    "pages_header_stripped": 76,
+    "chunks": 634
+  },
+  "v1": {
+    "pdf": "/root/.claude/uploads/bec26a70-0f55-5959-8160-62e58d70959f/0367ce31-Hand_book_26-27.pdf",
+    "pages_ok": 86,
+    "pages_skipped": [],
+    "pages_pymupdf_fallback": [],
+    "pages_header_stripped": 73,
+    "chunks": 597
+  }
+}

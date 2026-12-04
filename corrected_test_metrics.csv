@@ -1,0 +1,7 @@
+"Run","System","Test_Queries","Token_F1_Percent","Exact_Match_Percent"
+"Run 1","B1 - Static Retrieval","12","38.83","0"
+"Run 1","B2 - Version-Aware RAG","12","63.37","8.33"
+"Run 1","B3 - Change-Aware Router","12","55.45","0"
+"Run 2","B1 - Static Retrieval","12","38.25","0"
+"Run 2","B2 - Version-Aware RAG","12","61.82","0"
+"Run 2","B3 - Change-Aware Router","12","55.14","0"
