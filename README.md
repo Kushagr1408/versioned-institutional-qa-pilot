@@ -157,11 +157,13 @@ corrected normalizer. Exact match, routing counts and latency did not change; To
   to this repository and the manifest was extended. All earlier manifest lines are unchanged.
 * `rescore_punctuation_audit.py`: only a personal path in its usage text and one error message were removed;
   the code is unchanged.
+* `corpus/extraction_report.json` records the paths of the PDFs on the machine where the corpus was built;
+  these paths are not meaningful elsewhere.
 
 ## AI assistance
 
 Parts of the code, analysis scripts and the manuscript were developed with assistance from AI tools (Claude, by
-Anthropic). <!-- Add any other AI tool you actually used, so this matches the disclosure in the paper. -->
+Anthropic).
 The authors checked the results and take responsibility for the work.
 
 ## Citation
